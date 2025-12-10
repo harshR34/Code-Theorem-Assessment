@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackIn Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="assets/Logos/Logo.png" srcset="
+            assets/Logos/Logo.png 1x,
+            assets/Logos/Logo@2x.png 2x,
+            assets/Logos/Logo@3x.png 3x
+        " alt="Logo">
+            </div>
+
+
+            <ul class="menu">
+                <li class="active" data-icon="dashboard"><img src="assets/icons/dashboard-on.svg"> Dashboard</li>
+                <li data-icon="invoice"><img src="assets/icons/invoice-off.svg"> Invoices</li>
+                <li data-icon="proposals"><img src="assets/icons/proposals-off.svg"> Proposals</li>
+                <li data-icon="services"><img src="assets/icons/services-off.svg"> Services</li>
+                <li data-icon="transactions"><img src="assets/icons/transactions-off.svg"> Transactions</li>
+                <li data-icon="projects"><img src="assets/icons/projects-off.svg"> Projects</li>
+                <li data-icon="customers"><img src="assets/icons/customers-off.svg"> Customers</li>
+            </ul>
+
+            <ul class="bottom-menu">
+                <li data-icon="settings"><img src="assets/icons/settings-off.svg"> Settings</li>
+                <li data-icon="logout"><img src="assets/icons/logout-off.svg"> Log out</li>
+            </ul>
+        </aside>
+
+        <main class="main">
+
+            <div class="topbar">
+                <h2>Hi, Welcome back <span class="name">Robert!</span></h2>
+
+                <div style="display:flex;align-items:center;gap:15px;">
+                    <div class="search">
+                        <img src="assets/icons/search.svg" class="search-icon">
+                        <input type="text" placeholder="Search...">
+                    </div>
+
+                    <div class="notification-bell">
+                        <button class="notification-button">
+                            <img src="assets/icons/notifications.svg" alt="Notifications Icon" style="color: white;">
+                        </button>
+                        <span class="red-dot"></span>
+                    </div>
+
+                    <img src="assets/user_images/Ellipse 3.png" class="profile">
+                </div>
+            </div>
+
+            <div>
+                <h3 class="section-title">Finance Overview</h3>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <h4>$ 2,77,120</h4>
+                        <p>Sales</p>
+                        <img src="assets/icons/insights.svg">
+                    </div>
+                    <div class="stat-card">
+                        <h4>$ 60,100</h4>
+                        <p>Expense</p>
+                        <img src="assets/icons/expense.svg">
+                    </div>
+                    <div class="stat-card">
+                        <h4>$ 57,230</h4>
+                        <p>Profit</p>
+                        <img src="assets/icons/profit.svg">
+                    </div>
+                    <div class="stat-card">
+                        <h4>$ 1,60,124</h4>
+                        <p>Income</p>
+                        <img src="assets/icons/income.svg">
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-table">
+                <div class="table-header">
+                    <h4>Current Projects</h4>
+                    <button class="btn-create">Create</button>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Project Name</th>
+                                <th>Customer</th>
+                                <th>Sent Date</th>
+                                <th>Amount</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="projects-body"></tbody>
+                    </table>
+                </div>
+            </div>
+
+
+            <div class="events">
+                <h4>Events</h4>
+
+
+                <div class="event-item">
+                    <img src="assets/user_images/Ellipse 45.png">
+                    <div>
+                        <h5>Wade Warren</h5>
+                        <p>🎂 <span style="color: #3b82f6;">Birthday</span><span style="color: gray;"> •</span><span
+                                style="color: #000;"> Today</span></p>
+                    </div>
+                    <span class="tag wish">Wish</span>
+                </div>
+
+                <div class="event-item">
+                    <img src="assets/user_images/Ellipse 46.png">
+                    <div>
+                        <h5>Wade Warren</h5>
+                        <p>🤝 <span style="color: #3b82f6;">Joining Us</span><span style="color: gray;"> •</span><span
+                                style="color: #000;"> Today</span></p>
+                    </div>
+                    <span class="tag congrats">Congratulations</span>
+                </div>
+
+                <div class="event-item">
+                    <img src="assets/user_images/Ellipse 47.png">
+                    <div>
+                        <h5>Wade Warren</h5>
+                        <p>💼 Work Anniversary • 7 September, 2022</p>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <img src="assets/user_images/Ellipse 46.png">
+                    <div>
+                        <h5>Wade Warren</h5>
+                        <p>💼 New Joining • 10 September, 2025</p>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
